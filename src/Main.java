@@ -57,5 +57,7 @@ public class Main {
         numberWorker = numberWorker + 94;
         hours = numberWorker * 8;
         System.out.println("Если в компании работает " + numberWorker + " человек, то всего " + hours + " часов работы может быть поделено между сотрудниками ");
+
+        https://github.com/AnastasiaNadezhdina/HW2.git
         }
     }
